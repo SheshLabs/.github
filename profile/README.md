@@ -33,6 +33,12 @@ A small model kept all 1,024 entries. Moving a correction from the end to the mi
 We trained a small Transformer on questions that always named Mira first. Across five languages, it scored **94.65%** in that order and **6.49%** when Rani came first.<br>
 [Code and data (ZIP)](https://www.sheshlabs.com/name-order-v1.zip)
 
+## SheshBox
+
+[SheshBox](https://box.sheshlabs.com/) brings 250 file tools into the browser. Try the sample PDF, reverse its pages and pass the result straight to the annotation tool. Processing happens on your device. The repository explains what the browser stores and includes four offline export checks.
+
+[Source code](https://github.com/SheshLabs/SheshBox) · [Tool directory](https://github.com/SheshLabs/SheshBox/blob/main/docs/tools.md) · [Privacy and storage](https://github.com/SheshLabs/SheshBox#what-stays-on-your-device)
+
 ---
 
 [Publications](https://www.sheshlabs.com/publications) · [Research journal](https://www.sheshlabs.com/journal) · [Context &amp; Evidence Lab](https://www.sheshlabs.com/1-01x#demo) · [hello@sheshlabs.com](mailto:hello@sheshlabs.com)
